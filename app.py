@@ -6,7 +6,7 @@ st.title("CVC & Redbend Range Name Generator")
 ranges = []
 start = 1
 chunk = 10000
-end_limit = 100000
+end_limit = 600000
 
 while start <= end_limit:
     end = min(start + chunk - 1, end_limit)
@@ -43,3 +43,4 @@ st.download_button(
     file_name=f"{start_val}_TO_{end_val}.txt",
     mime="text/plain"
 )
+
